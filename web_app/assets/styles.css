@@ -1,0 +1,30 @@
+/* Ana konteyner */
+.stApp {
+    background-color: #f5f5f5;
+}
+
+/* Sohbet mesajları */
+.stChatMessage {
+    border-radius: 15px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+}
+
+/* Kullanıcı mesajları */
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] {
+    background-color: #e3f2fd;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Asistan mesajları */
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] {
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Kayıt butonu */
+.audio-recorder {
+    margin: 1rem 0;
+}
